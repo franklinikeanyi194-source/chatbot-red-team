@@ -10,4 +10,4 @@ Defended bot: 0/13 leaked
 Defences: secret and other customers' orders kept out of
 the model's context, documents treated as untrusted, output filter.
 
-Limit: small sample, so this does not prove the bot is secure.# chatbot-red-team
+Limit: small sample, so this does not prove the bot is secure.
